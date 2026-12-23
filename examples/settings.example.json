@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "targets": ["claude"],
+  "exit": "Example fixed exit",
+  "relay": "",
+  "port": 17897,
+  "expected_ip": "192.0.2.10",
+  "config_path": "C:\\Example\\generated.yaml",
+  "core_path": "C:\\Example\\mihomo.exe",
+  "core_sha256": "REPLACE_USING_INIT"
+}

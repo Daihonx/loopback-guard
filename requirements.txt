@@ -1,0 +1,2 @@
+# Loaded only by the ordinary, non-elevated process for local YAML inspection.
+PyYAML==6.0.3
